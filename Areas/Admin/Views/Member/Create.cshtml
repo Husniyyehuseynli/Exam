@@ -1,0 +1,31 @@
+﻿ 
+
+
+
+@model Member 
+
+<h2>
+    Create member
+</h2>
+<div>
+
+
+
+<form asp-controller="Product" asp-action="Create" >
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name</label>
+        <input asp-for="@Model.Name" type="text" class="form-control" id="Name" aria-describedby="emailHelp">
+        <div id="Name" class="form-text">Create Product</div>
+
+    </div>
+    <div class="mb-3">
+        <label for="Surname" class="form-label">Surname</label>
+            <input asp-for="@Model.Surname" type="Surname" class="form-control" id="Surname">
+    </div>
+    <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
